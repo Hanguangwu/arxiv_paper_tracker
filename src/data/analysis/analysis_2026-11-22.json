@@ -1,0 +1,399 @@
+{
+  "keywords": [
+    {
+      "word": "models",
+      "score": 0.10484334794426886
+    },
+    {
+      "word": "model",
+      "score": 0.08135425541113772
+    },
+    {
+      "word": "agent",
+      "score": 0.07403367956633858
+    },
+    {
+      "word": "learning",
+      "score": 0.07000243334133292
+    },
+    {
+      "word": "llm",
+      "score": 0.06743170493922954
+    },
+    {
+      "word": "framework",
+      "score": 0.06701272758182301
+    },
+    {
+      "word": "layer",
+      "score": 0.060427782364048915
+    },
+    {
+      "word": "agents",
+      "score": 0.06030678067284489
+    },
+    {
+      "word": "present",
+      "score": 0.056523331222781234
+    },
+    {
+      "word": "based",
+      "score": 0.054258110028183065
+    },
+    {
+      "word": "information",
+      "score": 0.05126165882769698
+    },
+    {
+      "word": "data",
+      "score": 0.04865213784393892
+    },
+    {
+      "word": "single",
+      "score": 0.04810947761930344
+    },
+    {
+      "word": "task",
+      "score": 0.047931685398074214
+    },
+    {
+      "word": "representation",
+      "score": 0.04684888845168008
+    },
+    {
+      "word": "synthetic",
+      "score": 0.04623308212219911
+    },
+    {
+      "word": "video",
+      "score": 0.046073619573292375
+    },
+    {
+      "word": "null",
+      "score": 0.046014937125000904
+    },
+    {
+      "word": "using",
+      "score": 0.04587603653156655
+    },
+    {
+      "word": "feature",
+      "score": 0.04586346892690506
+    },
+    {
+      "word": "cross",
+      "score": 0.045862540400050944
+    },
+    {
+      "word": "depth",
+      "score": 0.045147453196188826
+    },
+    {
+      "word": "teacher",
+      "score": 0.04513682794077675
+    },
+    {
+      "word": "training",
+      "score": 0.044760082032440605
+    },
+    {
+      "word": "features",
+      "score": 0.043535185555456865
+    },
+    {
+      "word": "decision",
+      "score": 0.04350650006670281
+    },
+    {
+      "word": "real",
+      "score": 0.043416003595583036
+    },
+    {
+      "word": "layers",
+      "score": 0.04190251777086385
+    },
+    {
+      "word": "level",
+      "score": 0.040497767568132864
+    },
+    {
+      "word": "text",
+      "score": 0.03979325748517357
+    },
+    {
+      "word": "content",
+      "score": 0.039197355107644445
+    },
+    {
+      "word": "shared",
+      "score": 0.038445579782697886
+    },
+    {
+      "word": "image",
+      "score": 0.03734685312561602
+    },
+    {
+      "word": "post",
+      "score": 0.03692062532138431
+    },
+    {
+      "word": "design",
+      "score": 0.03691759249381734
+    },
+    {
+      "word": "policy",
+      "score": 0.03615332844064282
+    },
+    {
+      "word": "systems",
+      "score": 0.03575668884606345
+    },
+    {
+      "word": "answers",
+      "score": 0.035748686447656754
+    },
+    {
+      "word": "language",
+      "score": 0.03418146828847559
+    },
+    {
+      "word": "action",
+      "score": 0.033891243019413195
+    },
+    {
+      "word": "reasoning",
+      "score": 0.033884421109801534
+    },
+    {
+      "word": "test",
+      "score": 0.03375169060163934
+    },
+    {
+      "word": "window",
+      "score": 0.032728049817704816
+    },
+    {
+      "word": "post training",
+      "score": 0.03250034289148042
+    },
+    {
+      "word": "diffusion",
+      "score": 0.03179687573841113
+    },
+    {
+      "word": "base",
+      "score": 0.031725391614884565
+    },
+    {
+      "word": "candidate",
+      "score": 0.031290718611834266
+    },
+    {
+      "word": "prior",
+      "score": 0.03100037140031299
+    },
+    {
+      "word": "multimodal",
+      "score": 0.030868826015226357
+    },
+    {
+      "word": "lies",
+      "score": 0.030546150838921364
+    },
+    {
+      "word": "dynamics",
+      "score": 0.030306262450537927
+    },
+    {
+      "word": "dysplasia",
+      "score": 0.03029869116884982
+    },
+    {
+      "word": "concept",
+      "score": 0.028150263483458865
+    },
+    {
+      "word": "token",
+      "score": 0.027974394657598572
+    },
+    {
+      "word": "multi",
+      "score": 0.027405379362601727
+    },
+    {
+      "word": "accuracy",
+      "score": 0.027252423119230443
+    },
+    {
+      "word": "space",
+      "score": 0.026592568571689783
+    },
+    {
+      "word": "effects",
+      "score": 0.026482395253782966
+    },
+    {
+      "word": "direction",
+      "score": 0.02573597909968992
+    },
+    {
+      "word": "language models",
+      "score": 0.024093683807903776
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "words": [
+        "models",
+        "model",
+        "agent",
+        "learning",
+        "llm",
+        "framework",
+        "layer",
+        "agents",
+        "present",
+        "based",
+        "information",
+        "data"
+      ],
+      "score": 0.066342
+    },
+    {
+      "id": 2,
+      "words": [
+        "single",
+        "task",
+        "representation",
+        "synthetic",
+        "video",
+        "null",
+        "using",
+        "feature",
+        "cross",
+        "depth",
+        "teacher",
+        "training"
+      ],
+      "score": 0.046155
+    },
+    {
+      "id": 3,
+      "words": [
+        "features",
+        "decision",
+        "real",
+        "layers",
+        "level",
+        "text",
+        "content",
+        "shared",
+        "image",
+        "post",
+        "design",
+        "policy"
+      ],
+      "score": 0.039803
+    },
+    {
+      "id": 4,
+      "words": [
+        "systems",
+        "answers",
+        "language",
+        "action",
+        "reasoning",
+        "test",
+        "window",
+        "post training",
+        "diffusion",
+        "base",
+        "candidate",
+        "prior"
+      ],
+      "score": 0.033188
+    },
+    {
+      "id": 5,
+      "words": [
+        "multimodal",
+        "lies",
+        "dynamics",
+        "dysplasia",
+        "concept",
+        "token",
+        "multi",
+        "accuracy",
+        "space",
+        "effects",
+        "direction",
+        "language models"
+      ],
+      "score": 0.027976
+    }
+  ],
+  "llm_analysis": {
+    "hotspots": "LLM-centric agent frameworks, multimodal representation learning (video/text/cross-modal), synthetic data generation for training efficiency, teacher-student distillation and layer-wise optimization, embodied decision-making in robotics",
+    "trends": "Shift from single-model to multi-agent systems, convergence of foundation models with robotic control, synthetic-to-real transfer as default paradigm, hardware-aware model scaling (depth/layer efficiency), unified frameworks for perception-reasoning-action loops",
+    "future_directions": "Self-evolving agent ecosystems, neuromorphic/energy-efficient foundation models, formal verification for agent safety, cross-domain foundation models for scientific discovery, decentralized learning with privacy guarantees",
+    "analysis_summary": "The field centers on operationalizing foundation models through agentic architectures, with heavy emphasis on representation efficiency (layers/features), synthetic data pipelines, and cross-modal grounding. Research bridges cs.CV/cs.CL/cs.RO via unified frameworks, while cs.DC/cs.CR/cs.AR address deployment constraints. The trajectory moves from static models to adaptive, embodied, and verifiable agent collectives."
+  },
+  "wordcloud": {
+    "path": "/home/runner/work/arxiv_paper_tracker/arxiv_paper_tracker/src/data/analysis/wordcloud_2026-11-22.png"
+  },
+  "statistics": {
+    "total_papers": 30,
+    "total_authors": 149,
+    "categories_count": 16,
+    "category_distribution": {
+      "cs.AI": 19,
+      "cs.LG": 16,
+      "cs.CV": 9,
+      "cs.CR": 5,
+      "cs.SE": 3,
+      "cs.CL": 3,
+      "cs.RO": 2,
+      "cs.IR": 2,
+      "cs.DC": 1,
+      "stat.ME": 1
+    },
+    "primary_distribution": {
+      "cs.AI": 7,
+      "cs.CV": 6,
+      "cs.LG": 5,
+      "cs.CR": 5,
+      "cs.DC": 1,
+      "cs.RO": 1,
+      "stat.ME": 1,
+      "cs.SE": 1,
+      "cs.CL": 1,
+      "cs.IR": 1
+    },
+    "top_authors": {
+      "Tuna Han Salih Meral": 1,
+      "Kaan Oktay": 1,
+      "Alec Helbling": 1,
+      "Atakan Kara": 1,
+      "Duen Horng Chau": 1,
+      "Pinar Yanardag": 1,
+      "Weihao Cheng": 1,
+      "Jinbin Luo": 1,
+      "Xiaozhe Yao": 1,
+      "Shang Yang": 1
+    },
+    "top_keywords": [
+      "models",
+      "model",
+      "agent",
+      "learning",
+      "llm",
+      "framework",
+      "layer",
+      "agents",
+      "present",
+      "based"
+    ]
+  },
+  "date": "2026-11-22"
+}

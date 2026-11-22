@@ -1,399 +1,399 @@
 {
   "keywords": [
     {
-      "word": "model",
-      "score": 0.09691695569438467
-    },
-    {
       "word": "models",
-      "score": 0.08117966363549442
+      "score": 0.10484334794426886
     },
     {
-      "word": "data",
-      "score": 0.07277709567235255
-    },
-    {
-      "word": "language",
-      "score": 0.07104924481753229
-    },
-    {
-      "word": "foundation",
-      "score": 0.06920046203775794
-    },
-    {
-      "word": "training",
-      "score": 0.06572387008017636
+      "word": "model",
+      "score": 0.08135425541113772
     },
     {
       "word": "agent",
-      "score": 0.06280210281565879
-    },
-    {
-      "word": "diffusion",
-      "score": 0.06179963414136755
-    },
-    {
-      "word": "analysis",
-      "score": 0.058692649325390554
-    },
-    {
-      "word": "record",
-      "score": 0.05845796487865461
-    },
-    {
-      "word": "using",
-      "score": 0.057214654150168354
-    },
-    {
-      "word": "agents",
-      "score": 0.05659933820823814
-    },
-    {
-      "word": "world",
-      "score": 0.05602952426576306
-    },
-    {
-      "word": "time",
-      "score": 0.053902750474858735
-    },
-    {
-      "word": "state",
-      "score": 0.053254625989729035
-    },
-    {
-      "word": "based",
-      "score": 0.05191540159066602
-    },
-    {
-      "word": "human",
-      "score": 0.05021684532614132
-    },
-    {
-      "word": "spatial",
-      "score": 0.04954201988449801
-    },
-    {
-      "word": "level",
-      "score": 0.049036616069717286
-    },
-    {
-      "word": "task",
-      "score": 0.0489302359072516
-    },
-    {
-      "word": "systems",
-      "score": 0.0471969014474188
+      "score": 0.07403367956633858
     },
     {
       "word": "learning",
-      "score": 0.04686849678487377
+      "score": 0.07000243334133292
     },
     {
-      "word": "loss",
-      "score": 0.04443611768403746
+      "word": "llm",
+      "score": 0.06743170493922954
     },
     {
-      "word": "pipeline",
-      "score": 0.043327492584443246
+      "word": "framework",
+      "score": 0.06701272758182301
     },
     {
-      "word": "research",
-      "score": 0.04216715153450215
+      "word": "layer",
+      "score": 0.060427782364048915
     },
     {
-      "word": "proofs",
-      "score": 0.04010744026048246
+      "word": "agents",
+      "score": 0.06030678067284489
     },
     {
-      "word": "output",
-      "score": 0.03993997614276826
+      "word": "present",
+      "score": 0.056523331222781234
     },
     {
-      "word": "simulations",
-      "score": 0.039288461978274423
-    },
-    {
-      "word": "verifier",
-      "score": 0.038371020213197146
-    },
-    {
-      "word": "retrieval",
-      "score": 0.038342985232403475
-    },
-    {
-      "word": "text",
-      "score": 0.038222751302110905
-    },
-    {
-      "word": "global",
-      "score": 0.03780097352958206
-    },
-    {
-      "word": "test",
-      "score": 0.03777730096617624
-    },
-    {
-      "word": "target",
-      "score": 0.03615033786864302
-    },
-    {
-      "word": "space",
-      "score": 0.03535564810878293
-    },
-    {
-      "word": "error",
-      "score": 0.03511024236793544
-    },
-    {
-      "word": "environments",
-      "score": 0.03239119549022309
-    },
-    {
-      "word": "code",
-      "score": 0.03229230736332661
-    },
-    {
-      "word": "end",
-      "score": 0.031915190395139105
-    },
-    {
-      "word": "clutter",
-      "score": 0.03181765160226119
+      "word": "based",
+      "score": 0.054258110028183065
     },
     {
       "word": "information",
-      "score": 0.031351715789071186
+      "score": 0.05126165882769698
     },
     {
-      "word": "trained",
-      "score": 0.0309543069435216
-    },
-    {
-      "word": "methods",
-      "score": 0.030777595020853386
-    },
-    {
-      "word": "textseal",
-      "score": 0.030625933704844118
-    },
-    {
-      "word": "image",
-      "score": 0.030543557128458666
-    },
-    {
-      "word": "memory",
-      "score": 0.030464548729006793
-    },
-    {
-      "word": "performance",
-      "score": 0.030281532602095276
-    },
-    {
-      "word": "real",
-      "score": 0.030067269145213064
-    },
-    {
-      "word": "luggage",
-      "score": 0.029815166724361884
-    },
-    {
-      "word": "particle",
-      "score": 0.02885063785184958
-    },
-    {
-      "word": "large",
-      "score": 0.028685227296624323
-    },
-    {
-      "word": "introduce",
-      "score": 0.02863279795473551
+      "word": "data",
+      "score": 0.04865213784393892
     },
     {
       "word": "single",
-      "score": 0.028443638031381144
+      "score": 0.04810947761930344
     },
     {
-      "word": "cost",
-      "score": 0.028299814545844026
+      "word": "task",
+      "score": 0.047931685398074214
     },
     {
-      "word": "generation",
-      "score": 0.027690083705280637
+      "word": "representation",
+      "score": 0.04684888845168008
     },
     {
-      "word": "number",
-      "score": 0.027601817388716334
+      "word": "synthetic",
+      "score": 0.04623308212219911
     },
     {
-      "word": "including",
-      "score": 0.02750726275139523
+      "word": "video",
+      "score": 0.046073619573292375
     },
     {
-      "word": "does",
-      "score": 0.026545601352976286
+      "word": "null",
+      "score": 0.046014937125000904
     },
     {
-      "word": "set",
-      "score": 0.025364010421190762
+      "word": "using",
+      "score": 0.04587603653156655
+    },
+    {
+      "word": "feature",
+      "score": 0.04586346892690506
+    },
+    {
+      "word": "cross",
+      "score": 0.045862540400050944
+    },
+    {
+      "word": "depth",
+      "score": 0.045147453196188826
+    },
+    {
+      "word": "teacher",
+      "score": 0.04513682794077675
+    },
+    {
+      "word": "training",
+      "score": 0.044760082032440605
+    },
+    {
+      "word": "features",
+      "score": 0.043535185555456865
+    },
+    {
+      "word": "decision",
+      "score": 0.04350650006670281
+    },
+    {
+      "word": "real",
+      "score": 0.043416003595583036
+    },
+    {
+      "word": "layers",
+      "score": 0.04190251777086385
+    },
+    {
+      "word": "level",
+      "score": 0.040497767568132864
+    },
+    {
+      "word": "text",
+      "score": 0.03979325748517357
+    },
+    {
+      "word": "content",
+      "score": 0.039197355107644445
+    },
+    {
+      "word": "shared",
+      "score": 0.038445579782697886
+    },
+    {
+      "word": "image",
+      "score": 0.03734685312561602
+    },
+    {
+      "word": "post",
+      "score": 0.03692062532138431
+    },
+    {
+      "word": "design",
+      "score": 0.03691759249381734
+    },
+    {
+      "word": "policy",
+      "score": 0.03615332844064282
+    },
+    {
+      "word": "systems",
+      "score": 0.03575668884606345
+    },
+    {
+      "word": "answers",
+      "score": 0.035748686447656754
+    },
+    {
+      "word": "language",
+      "score": 0.03418146828847559
+    },
+    {
+      "word": "action",
+      "score": 0.033891243019413195
+    },
+    {
+      "word": "reasoning",
+      "score": 0.033884421109801534
+    },
+    {
+      "word": "test",
+      "score": 0.03375169060163934
+    },
+    {
+      "word": "window",
+      "score": 0.032728049817704816
+    },
+    {
+      "word": "post training",
+      "score": 0.03250034289148042
+    },
+    {
+      "word": "diffusion",
+      "score": 0.03179687573841113
+    },
+    {
+      "word": "base",
+      "score": 0.031725391614884565
+    },
+    {
+      "word": "candidate",
+      "score": 0.031290718611834266
+    },
+    {
+      "word": "prior",
+      "score": 0.03100037140031299
+    },
+    {
+      "word": "multimodal",
+      "score": 0.030868826015226357
+    },
+    {
+      "word": "lies",
+      "score": 0.030546150838921364
+    },
+    {
+      "word": "dynamics",
+      "score": 0.030306262450537927
+    },
+    {
+      "word": "dysplasia",
+      "score": 0.03029869116884982
+    },
+    {
+      "word": "concept",
+      "score": 0.028150263483458865
     },
     {
       "word": "token",
-      "score": 0.02416190305869676
+      "score": 0.027974394657598572
+    },
+    {
+      "word": "multi",
+      "score": 0.027405379362601727
+    },
+    {
+      "word": "accuracy",
+      "score": 0.027252423119230443
+    },
+    {
+      "word": "space",
+      "score": 0.026592568571689783
+    },
+    {
+      "word": "effects",
+      "score": 0.026482395253782966
+    },
+    {
+      "word": "direction",
+      "score": 0.02573597909968992
+    },
+    {
+      "word": "language models",
+      "score": 0.024093683807903776
     }
   ],
   "topics": [
     {
       "id": 1,
       "words": [
-        "model",
         "models",
-        "data",
-        "language",
-        "foundation",
-        "training",
+        "model",
         "agent",
-        "diffusion",
-        "analysis",
-        "record",
-        "using",
-        "agents"
+        "learning",
+        "llm",
+        "framework",
+        "layer",
+        "agents",
+        "present",
+        "based",
+        "information",
+        "data"
       ],
-      "score": 0.067701
+      "score": 0.066342
     },
     {
       "id": 2,
       "words": [
-        "world",
-        "time",
-        "state",
-        "based",
-        "human",
-        "spatial",
-        "level",
+        "single",
         "task",
-        "systems",
-        "learning",
-        "loss",
-        "pipeline"
+        "representation",
+        "synthetic",
+        "video",
+        "null",
+        "using",
+        "feature",
+        "cross",
+        "depth",
+        "teacher",
+        "training"
       ],
-      "score": 0.049555
+      "score": 0.046155
     },
     {
       "id": 3,
       "words": [
-        "research",
-        "proofs",
-        "output",
-        "simulations",
-        "verifier",
-        "retrieval",
+        "features",
+        "decision",
+        "real",
+        "layers",
+        "level",
         "text",
-        "global",
-        "test",
-        "target",
-        "space",
-        "error"
+        "content",
+        "shared",
+        "image",
+        "post",
+        "design",
+        "policy"
       ],
-      "score": 0.03822
+      "score": 0.039803
     },
     {
       "id": 4,
       "words": [
-        "environments",
-        "code",
-        "end",
-        "clutter",
-        "information",
-        "trained",
-        "methods",
-        "textseal",
-        "image",
-        "memory",
-        "performance",
-        "real"
+        "systems",
+        "answers",
+        "language",
+        "action",
+        "reasoning",
+        "test",
+        "window",
+        "post training",
+        "diffusion",
+        "base",
+        "candidate",
+        "prior"
       ],
-      "score": 0.031124
+      "score": 0.033188
     },
     {
       "id": 5,
       "words": [
-        "luggage",
-        "particle",
-        "large",
-        "introduce",
-        "single",
-        "cost",
-        "generation",
-        "number",
-        "including",
-        "does",
-        "set",
-        "token"
+        "multimodal",
+        "lies",
+        "dynamics",
+        "dysplasia",
+        "concept",
+        "token",
+        "multi",
+        "accuracy",
+        "space",
+        "effects",
+        "direction",
+        "language models"
       ],
-      "score": 0.027633
+      "score": 0.027976
     }
   ],
   "llm_analysis": {
-    "hotspots": "Foundation model scaling & alignment (LLMs/VLMs), Agentic AI & multi-agent systems (planning, tool use, world modeling), Diffusion/generative models for high-fidelity synthesis (video, 3D, scientific data), Retrieval-Augmented Generation (RAG) & long-context processing, AI for Scientific Discovery (simulation, physics-informed ML), Trustworthy AI (verification, robustness, safety, formal proofs).",
-    "trends": "Shift from static models to stateful, interactive agents operating in environments (\"world models\"), Convergence of language, vision, and action (embodied AI / spatial intelligence), Rise of synthetic data & self-play for post-training alignment, Increased focus on inference-time compute scaling (test-time training, search, verifiers), Hardware-aware model design & efficient training/inference pipelines, Formal verification & mechanistic interpretability gaining traction.",
-    "future_directions": "Autonomous agents with long-horizon reasoning & continual learning in open worlds, Unified world models integrating physics, semantics, and geometry for simulation & planning, Scaling laws for agentic systems & inference compute, Provably safe & aligned foundation models via formal methods, Personalized & private on-device foundation models, AI-driven scientific method automation (hypothesis -> simulation -> validation).",
-    "analysis_summary": "The field is rapidly consolidating around foundation models as universal backbones, extended into agentic systems that perceive, reason, and act in complex environments. Core tensions drive research: scaling vs. efficiency, autonomy vs. control/verification, generality vs. specialization. The integration of language, vision, physics, and action (spatial/temporal reasoning) defines the next frontier, with rigorous evaluation, synthetic data, and formal guarantees becoming critical for real-world deployment."
+    "hotspots": "LLM-centric agent frameworks, multimodal representation learning (video/text/cross-modal), synthetic data generation for training efficiency, teacher-student distillation and layer-wise optimization, embodied decision-making in robotics",
+    "trends": "Shift from single-model to multi-agent systems, convergence of foundation models with robotic control, synthetic-to-real transfer as default paradigm, hardware-aware model scaling (depth/layer efficiency), unified frameworks for perception-reasoning-action loops",
+    "future_directions": "Self-evolving agent ecosystems, neuromorphic/energy-efficient foundation models, formal verification for agent safety, cross-domain foundation models for scientific discovery, decentralized learning with privacy guarantees",
+    "analysis_summary": "The field centers on operationalizing foundation models through agentic architectures, with heavy emphasis on representation efficiency (layers/features), synthetic data pipelines, and cross-modal grounding. Research bridges cs.CV/cs.CL/cs.RO via unified frameworks, while cs.DC/cs.CR/cs.AR address deployment constraints. The trajectory moves from static models to adaptive, embodied, and verifiable agent collectives."
   },
   "wordcloud": {
-    "path": "/home/runner/work/arxiv_paper_tracker/arxiv_paper_tracker/src/data/analysis/wordcloud_2026-11-01.png"
+    "path": "/home/runner/work/arxiv_paper_tracker/arxiv_paper_tracker/src/data/analysis/wordcloud_2026-11-22.png"
   },
   "statistics": {
     "total_papers": 30,
-    "total_authors": 145,
-    "categories_count": 25,
+    "total_authors": 149,
+    "categories_count": 16,
     "category_distribution": {
-      "cs.AI": 20,
-      "cs.LG": 14,
-      "cs.CL": 7,
-      "cs.CV": 6,
-      "cs.CR": 3,
+      "cs.AI": 19,
+      "cs.LG": 16,
+      "cs.CV": 9,
+      "cs.CR": 5,
+      "cs.SE": 3,
+      "cs.CL": 3,
       "cs.RO": 2,
-      "cs.NE": 1,
-      "eess.SY": 1,
-      "physics.ao-ph": 1,
-      "stat.ML": 1
+      "cs.IR": 2,
+      "cs.DC": 1,
+      "stat.ME": 1
     },
     "primary_distribution": {
-      "cs.AI": 10,
-      "cs.LG": 6,
-      "cs.CV": 4,
-      "cs.CL": 2,
-      "cs.RO": 2,
-      "eess.SY": 1,
-      "physics.ao-ph": 1,
-      "cs.CR": 1,
-      "cs.NI": 1,
-      "cs.CE": 1
+      "cs.AI": 7,
+      "cs.CV": 6,
+      "cs.LG": 5,
+      "cs.CR": 5,
+      "cs.DC": 1,
+      "cs.RO": 1,
+      "stat.ME": 1,
+      "cs.SE": 1,
+      "cs.CL": 1,
+      "cs.IR": 1
     },
     "top_authors": {
-      "Zhongang Cai": 2,
-      "Ziwei Liu": 2,
-      "Haizhao Yang": 2,
-      "Moshe Shenfeld": 1,
-      "Eliad Tsfadia": 1,
-      "Katrina Ligett": 1,
-      "Nicolas Dufour": 1,
-      "Elouan Gardès": 1,
-      "Amil Dravid": 1,
-      "Patrick Pérez": 1
+      "Tuna Han Salih Meral": 1,
+      "Kaan Oktay": 1,
+      "Alec Helbling": 1,
+      "Atakan Kara": 1,
+      "Duen Horng Chau": 1,
+      "Pinar Yanardag": 1,
+      "Weihao Cheng": 1,
+      "Jinbin Luo": 1,
+      "Xiaozhe Yao": 1,
+      "Shang Yang": 1
     },
     "top_keywords": [
-      "model",
       "models",
-      "data",
-      "language",
-      "foundation",
-      "training",
+      "model",
       "agent",
-      "diffusion",
-      "analysis",
-      "record"
+      "learning",
+      "llm",
+      "framework",
+      "layer",
+      "agents",
+      "present",
+      "based"
     ]
   },
-  "date": "2026-11-01"
+  "date": "2026-11-22"
 }
