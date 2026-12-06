@@ -1,398 +1,396 @@
 {
   "keywords": [
     {
-      "word": "models",
-      "score": 0.1166540182564127
-    },
-    {
       "word": "model",
-      "score": 0.11311602947905369
+      "score": 0.12045294713562876
     },
     {
-      "word": "learning",
-      "score": 0.09394815818320607
-    },
-    {
-      "word": "language",
-      "score": 0.06877337974187614
-    },
-    {
-      "word": "based",
-      "score": 0.06714236132955914
-    },
-    {
-      "word": "time",
-      "score": 0.06647223100410085
-    },
-    {
-      "word": "image",
-      "score": 0.06577370031602661
-    },
-    {
-      "word": "decision",
-      "score": 0.06057180276107294
-    },
-    {
-      "word": "training",
-      "score": 0.059428913075890585
-    },
-    {
-      "word": "objects",
-      "score": 0.059096587324767
-    },
-    {
-      "word": "knowledge",
-      "score": 0.055975106128026655
-    },
-    {
-      "word": "data",
-      "score": 0.054277983454126946
-    },
-    {
-      "word": "benchmark",
-      "score": 0.05367064520934045
-    },
-    {
-      "word": "object",
-      "score": 0.0533191277220002
-    },
-    {
-      "word": "using",
-      "score": 0.051561514775006166
-    },
-    {
-      "word": "images",
-      "score": 0.050369701081262555
-    },
-    {
-      "word": "deployment",
-      "score": 0.04925494824000837
-    },
-    {
-      "word": "encoder",
-      "score": 0.04898809817591113
+      "word": "memory",
+      "score": 0.09074267793338377
     },
     {
       "word": "task",
-      "score": 0.0478562365373763
+      "score": 0.08647552097956158
     },
     {
-      "word": "reasoning",
-      "score": 0.045287455801821
+      "word": "models",
+      "score": 0.0830125615773031
     },
     {
-      "word": "bench",
-      "score": 0.044165467173097
+      "word": "learning",
+      "score": 0.08213742331358292
     },
     {
-      "word": "best",
-      "score": 0.04328093748557844
+      "word": "training",
+      "score": 0.07357845167153784
     },
     {
-      "word": "visual",
-      "score": 0.04283804158778723
+      "word": "diffusion",
+      "score": 0.07067425122007531
     },
     {
-      "word": "agent",
-      "score": 0.04218785977769841
+      "word": "features",
+      "score": 0.06852479472989231
     },
     {
-      "word": "language models",
-      "score": 0.04171804823505949
-    },
-    {
-      "word": "agents",
-      "score": 0.041633116810148266
-    },
-    {
-      "word": "scale",
-      "score": 0.04140826720674969
-    },
-    {
-      "word": "introduce",
-      "score": 0.0414039159195491
-    },
-    {
-      "word": "open",
-      "score": 0.041315142829925655
-    },
-    {
-      "word": "research",
-      "score": 0.04120818220398531
-    },
-    {
-      "word": "accuracy",
-      "score": 0.040041671201576
-    },
-    {
-      "word": "mean",
-      "score": 0.03917717950453249
-    },
-    {
-      "word": "real",
-      "score": 0.03844089474223257
-    },
-    {
-      "word": "tests",
-      "score": 0.03822274302523545
-    },
-    {
-      "word": "method",
-      "score": 0.03797558388487791
-    },
-    {
-      "word": "code",
-      "score": 0.03776526126098261
+      "word": "token",
+      "score": 0.06720143650237202
     },
     {
       "word": "single",
-      "score": 0.037696118744981334
+      "score": 0.06691870120242843
     },
     {
-      "word": "shape",
-      "score": 0.03717465175006619
-    },
-    {
-      "word": "evaluation",
-      "score": 0.03651574938480119
-    },
-    {
-      "word": "parameters",
-      "score": 0.03584308512954784
-    },
-    {
-      "word": "large",
-      "score": 0.03510330589952444
-    },
-    {
-      "word": "human",
-      "score": 0.035020350805509914
-    },
-    {
-      "word": "study",
-      "score": 0.03497414471499501
-    },
-    {
-      "word": "uncertainty",
-      "score": 0.03429415966875516
-    },
-    {
-      "word": "context",
-      "score": 0.03418001405739712
-    },
-    {
-      "word": "depth",
-      "score": 0.03403076624212773
-    },
-    {
-      "word": "tasks",
-      "score": 0.03353341819672961
-    },
-    {
-      "word": "questions",
-      "score": 0.032896240526444194
-    },
-    {
-      "word": "traces",
-      "score": 0.032216194047276395
-    },
-    {
-      "word": "world",
-      "score": 0.031846209634148505
-    },
-    {
-      "word": "timestamps",
-      "score": 0.02652001645941104
-    },
-    {
-      "word": "revisit",
-      "score": 0.026069846896438834
-    },
-    {
-      "word": "benchmarks",
-      "score": 0.025811764123533275
+      "word": "video",
+      "score": 0.0649048204575341
     },
     {
       "word": "state",
-      "score": 0.025502091523633585
+      "score": 0.05964255273035852
     },
     {
-      "word": "base",
-      "score": 0.023696727434812596
+      "word": "existing",
+      "score": 0.058841539386644826
     },
     {
-      "word": "matched",
-      "score": 0.022385719810065326
+      "word": "view",
+      "score": 0.05849207337013203
     },
     {
-      "word": "molt",
-      "score": 0.0220336858491623
+      "word": "data",
+      "score": 0.058457972440036546
     },
     {
-      "word": "loops",
-      "score": 0.01983031726424607
+      "word": "fixed",
+      "score": 0.057870351497234476
     },
     {
-      "word": "loop",
-      "score": 0.01921967484567364
+      "word": "language",
+      "score": 0.05767542716035187
     },
     {
-      "word": "moe",
-      "score": 0.01748819418821261
+      "word": "alignment",
+      "score": 0.053074677656180506
+    },
+    {
+      "word": "step",
+      "score": 0.05290406926452595
+    },
+    {
+      "word": "networks",
+      "score": 0.05131450213697297
+    },
+    {
+      "word": "control",
+      "score": 0.050220158390160516
+    },
+    {
+      "word": "study",
+      "score": 0.049300110698623764
+    },
+    {
+      "word": "multi",
+      "score": 0.04841266272479619
+    },
+    {
+      "word": "tasks",
+      "score": 0.04753582009479399
+    },
+    {
+      "word": "image",
+      "score": 0.04751995044871897
+    },
+    {
+      "word": "generation",
+      "score": 0.04689793595475783
+    },
+    {
+      "word": "local",
+      "score": 0.04685891634054454
+    },
+    {
+      "word": "visual",
+      "score": 0.04670639605532982
+    },
+    {
+      "word": "methods",
+      "score": 0.04468724150817154
+    },
+    {
+      "word": "inference",
+      "score": 0.04352307235438042
+    },
+    {
+      "word": "path",
+      "score": 0.04334288344251969
+    },
+    {
+      "word": "introduce",
+      "score": 0.04306658106231011
+    },
+    {
+      "word": "framework",
+      "score": 0.04200293839569695
+    },
+    {
+      "word": "different",
+      "score": 0.04171361536153893
+    },
+    {
+      "word": "pass",
+      "score": 0.04100993344654585
+    },
+    {
+      "word": "tokens",
+      "score": 0.04083068608603097
+    },
+    {
+      "word": "design",
+      "score": 0.04035873078867844
+    },
+    {
+      "word": "trained",
+      "score": 0.04005151465235006
+    },
+    {
+      "word": "reward",
+      "score": 0.039990736547274974
+    },
+    {
+      "word": "representation",
+      "score": 0.038738106838338796
+    },
+    {
+      "word": "action",
+      "score": 0.038420044772307434
+    },
+    {
+      "word": "time",
+      "score": 0.03790014229739867
+    },
+    {
+      "word": "information",
+      "score": 0.037451784020463785
+    },
+    {
+      "word": "self",
+      "score": 0.03693589487797895
+    },
+    {
+      "word": "temporal",
+      "score": 0.03534810098004306
+    },
+    {
+      "word": "standard",
+      "score": 0.034176240249952326
+    },
+    {
+      "word": "frozen",
+      "score": 0.03401171464149483
+    },
+    {
+      "word": "using",
+      "score": 0.033872987039472446
+    },
+    {
+      "word": "efficient",
+      "score": 0.03364431165868257
+    },
+    {
+      "word": "object",
+      "score": 0.0335654383780655
+    },
+    {
+      "word": "free",
+      "score": 0.0334261974076353
+    },
+    {
+      "word": "vision",
+      "score": 0.03307845828434894
+    },
+    {
+      "word": "policy",
+      "score": 0.032935844685589785
+    },
+    {
+      "word": "text",
+      "score": 0.032236707621940607
+    },
+    {
+      "word": "space",
+      "score": 0.0319658187569535
+    },
+    {
+      "word": "forward",
+      "score": 0.0315896397359062
+    },
+    {
+      "word": "instance",
+      "score": 0.03078915475300422
+    },
+    {
+      "word": "structure",
+      "score": 0.029322915951202656
+    },
+    {
+      "word": "method",
+      "score": 0.028804025353017015
+    },
+    {
+      "word": "work",
+      "score": 0.028637931208065567
     }
   ],
   "topics": [
     {
       "id": 1,
       "words": [
-        "models",
         "model",
+        "memory",
+        "task",
+        "models",
         "learning",
-        "language",
-        "based",
-        "time",
-        "image",
-        "decision",
         "training",
-        "objects",
-        "knowledge",
-        "data"
+        "diffusion",
+        "features",
+        "token",
+        "single",
+        "video",
+        "state"
       ],
-      "score": 0.073436
+      "score": 0.077856
     },
     {
       "id": 2,
       "words": [
-        "benchmark",
-        "object",
-        "using",
-        "images",
-        "deployment",
-        "encoder",
-        "task",
-        "reasoning",
-        "bench",
-        "best",
-        "visual",
-        "agent"
+        "existing",
+        "view",
+        "data",
+        "fixed",
+        "language",
+        "alignment",
+        "step",
+        "networks",
+        "control",
+        "study",
+        "multi",
+        "tasks"
       ],
-      "score": 0.047732
+      "score": 0.053675
     },
     {
       "id": 3,
       "words": [
-        "language models",
-        "agents",
-        "scale",
+        "image",
+        "generation",
+        "local",
+        "visual",
+        "methods",
+        "inference",
+        "path",
         "introduce",
-        "open",
-        "research",
-        "accuracy",
-        "mean",
-        "real",
-        "tests",
-        "method",
-        "code"
+        "framework",
+        "different",
+        "pass",
+        "tokens"
       ],
-      "score": 0.040026
+      "score": 0.044013
     },
     {
       "id": 4,
       "words": [
-        "single",
-        "shape",
-        "evaluation",
-        "parameters",
-        "large",
-        "human",
-        "study",
-        "uncertainty",
-        "context",
-        "depth",
-        "tasks",
-        "questions"
+        "design",
+        "trained",
+        "reward",
+        "representation",
+        "action",
+        "time",
+        "information",
+        "self",
+        "temporal",
+        "standard",
+        "frozen",
+        "using"
       ],
-      "score": 0.035105
+      "score": 0.037271
     },
     {
       "id": 5,
       "words": [
-        "traces",
-        "world",
-        "timestamps",
-        "revisit",
-        "benchmarks",
-        "state",
-        "base",
-        "matched",
-        "molt",
-        "loops",
-        "loop",
-        "moe"
+        "efficient",
+        "object",
+        "free",
+        "vision",
+        "policy",
+        "text",
+        "space",
+        "forward",
+        "instance",
+        "structure",
+        "method",
+        "work"
       ],
-      "score": 0.024385
+      "score": 0.031666
     }
   ],
   "llm_analysis": {
-    "hotspots": "Large language models (LLMs) and vision-language models (VLMs) scaling, autonomous agents with reasoning capabilities, standardized benchmarks for evaluation, efficient deployment techniques, and multimodal representation learning.",
-    "trends": "Shift from static model development to dynamic agent ecosystems; increasing focus on reasoning, planning, and tool use; convergence of vision and language through unified encoders; rise of open-source foundation models and reproducible benchmarks; emphasis on real-time, resource-constrained deployment.",
-    "future_directions": "Development of generalist agents capable of complex decision-making in open environments; scaling laws for agentic systems; unified multimodal benchmarks covering perception, reasoning, and action; hardware-aware model optimization; safety, alignment, and governance frameworks for deployed agents.",
-    "analysis_summary": "The field is rapidly evolving from model-centric research to agent-oriented systems, with strong emphasis on reasoning, multimodality, and practical deployment; open collaboration and rigorous benchmarking are becoming critical for measurable progress."
+    "hotspots": "Large-scale foundation models (LLMs, LVMs, multi-modal), diffusion-based generation (image/video), memory-augmented architectures & long-context modeling, embodied AI/robotics (control, state estimation), and alignment/safety mechanisms.",
+    "trends": "Shift from single-task/single-modality to unified multi-task/multi-modal generalist agents; emphasis on inference efficiency (single-step diffusion, fixed compute, token compression); integration of memory/state for continual/long-horizon reasoning; convergence of neuroscience/physics priors (quant-ph, q-bio.NC) with deep learning for robust representations.",
+    "future_directions": "Native multi-modal world models unifying video, language, and action; self-evolving/self-aligning systems with persistent memory; physics-informed and neuromorphic architectures for energy-efficient inference; generalist robotic policies via large-scale pre-training and sim-to-real transfer.",
+    "analysis_summary": "The landscape is dominated by scaling foundation models across vision, language, and action, driven by diffusion and transformer architectures. Core research pressure points are memory/context management, generation controllability, and deployment efficiency. Interdisciplinary signals (quantum, neuroscience, statistical physics) suggest a next wave of biologically/physically grounded architectures aiming for robust, efficient, and continual intelligence."
   },
   "wordcloud": {
-    "path": "/home/runner/work/arxiv_paper_tracker/arxiv_paper_tracker/src/data/analysis/wordcloud_2026-11-29.png"
+    "path": "/home/runner/work/arxiv_paper_tracker/arxiv_paper_tracker/src/data/analysis/wordcloud_2026-12-06.png"
   },
   "statistics": {
     "total_papers": 30,
-    "total_authors": 161,
-    "categories_count": 14,
+    "total_authors": 154,
+    "categories_count": 15,
     "category_distribution": {
-      "cs.LG": 20,
-      "cs.AI": 17,
-      "cs.CL": 7,
-      "cs.CV": 7,
-      "cs.SE": 2,
-      "cs.CR": 2,
-      "cs.CY": 2,
-      "cs.RO": 2,
-      "cs.NI": 1,
-      "eess.SP": 1
+      "cs.LG": 21,
+      "cs.AI": 14,
+      "cs.CV": 13,
+      "cs.RO": 5,
+      "cs.CL": 4,
+      "cs.GR": 3,
+      "quant-ph": 2,
+      "math.DS": 2,
+      "cs.HC": 1,
+      "q-bio.NC": 1
     },
     "primary_distribution": {
-      "cs.LG": 12,
-      "cs.CV": 6,
-      "cs.CL": 5,
-      "cs.CR": 2,
-      "cs.NI": 1,
-      "cs.SE": 1,
-      "cs.DB": 1,
-      "cs.RO": 1,
-      "cs.AI": 1
+      "cs.CV": 10,
+      "cs.LG": 8,
+      "cs.RO": 4,
+      "cs.CL": 3,
+      "quant-ph": 2,
+      "cs.AI": 2,
+      "q-bio.NC": 1
     },
     "top_authors": {
-      "Yalin E. Sagduyu": 1,
-      "Tugba Erpek": 1,
-      "Violeta Kastreva": 1,
-      "Philip Whittington": 1,
-      "Dennis Komm": 1,
-      "Tiago Pimentel": 1,
-      "Xueyang Yu": 1,
-      "Yifan Jing": 1,
-      "Taiming Lu": 1,
-      "Linrong Cai": 1
+      "Ryo Sakai": 2,
+      "Seokju Cho": 1,
+      "Chan Hee Song": 1,
+      "Abhishek Badki": 1,
+      "Hang Su": 1,
+      "Bowen Wen": 1,
+      "Ryo Hachiuma": 1,
+      "Byung-Kwan Lee": 1,
+      "Siyi Chen": 1,
+      "Valts Blukis": 1
     },
     "top_keywords": [
-      "models",
       "model",
+      "memory",
+      "task",
+      "models",
       "learning",
-      "language",
-      "based",
-      "time",
-      "image",
-      "decision",
       "training",
-      "objects"
+      "diffusion",
+      "features",
+      "token",
+      "single"
     ]
   },
-  "date": "2026-11-29"
+  "date": "2026-12-06"
 }

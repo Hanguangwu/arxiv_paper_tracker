@@ -1,0 +1,396 @@
+{
+  "keywords": [
+    {
+      "word": "model",
+      "score": 0.12045294713562876
+    },
+    {
+      "word": "memory",
+      "score": 0.09074267793338377
+    },
+    {
+      "word": "task",
+      "score": 0.08647552097956158
+    },
+    {
+      "word": "models",
+      "score": 0.0830125615773031
+    },
+    {
+      "word": "learning",
+      "score": 0.08213742331358292
+    },
+    {
+      "word": "training",
+      "score": 0.07357845167153784
+    },
+    {
+      "word": "diffusion",
+      "score": 0.07067425122007531
+    },
+    {
+      "word": "features",
+      "score": 0.06852479472989231
+    },
+    {
+      "word": "token",
+      "score": 0.06720143650237202
+    },
+    {
+      "word": "single",
+      "score": 0.06691870120242843
+    },
+    {
+      "word": "video",
+      "score": 0.0649048204575341
+    },
+    {
+      "word": "state",
+      "score": 0.05964255273035852
+    },
+    {
+      "word": "existing",
+      "score": 0.058841539386644826
+    },
+    {
+      "word": "view",
+      "score": 0.05849207337013203
+    },
+    {
+      "word": "data",
+      "score": 0.058457972440036546
+    },
+    {
+      "word": "fixed",
+      "score": 0.057870351497234476
+    },
+    {
+      "word": "language",
+      "score": 0.05767542716035187
+    },
+    {
+      "word": "alignment",
+      "score": 0.053074677656180506
+    },
+    {
+      "word": "step",
+      "score": 0.05290406926452595
+    },
+    {
+      "word": "networks",
+      "score": 0.05131450213697297
+    },
+    {
+      "word": "control",
+      "score": 0.050220158390160516
+    },
+    {
+      "word": "study",
+      "score": 0.049300110698623764
+    },
+    {
+      "word": "multi",
+      "score": 0.04841266272479619
+    },
+    {
+      "word": "tasks",
+      "score": 0.04753582009479399
+    },
+    {
+      "word": "image",
+      "score": 0.04751995044871897
+    },
+    {
+      "word": "generation",
+      "score": 0.04689793595475783
+    },
+    {
+      "word": "local",
+      "score": 0.04685891634054454
+    },
+    {
+      "word": "visual",
+      "score": 0.04670639605532982
+    },
+    {
+      "word": "methods",
+      "score": 0.04468724150817154
+    },
+    {
+      "word": "inference",
+      "score": 0.04352307235438042
+    },
+    {
+      "word": "path",
+      "score": 0.04334288344251969
+    },
+    {
+      "word": "introduce",
+      "score": 0.04306658106231011
+    },
+    {
+      "word": "framework",
+      "score": 0.04200293839569695
+    },
+    {
+      "word": "different",
+      "score": 0.04171361536153893
+    },
+    {
+      "word": "pass",
+      "score": 0.04100993344654585
+    },
+    {
+      "word": "tokens",
+      "score": 0.04083068608603097
+    },
+    {
+      "word": "design",
+      "score": 0.04035873078867844
+    },
+    {
+      "word": "trained",
+      "score": 0.04005151465235006
+    },
+    {
+      "word": "reward",
+      "score": 0.039990736547274974
+    },
+    {
+      "word": "representation",
+      "score": 0.038738106838338796
+    },
+    {
+      "word": "action",
+      "score": 0.038420044772307434
+    },
+    {
+      "word": "time",
+      "score": 0.03790014229739867
+    },
+    {
+      "word": "information",
+      "score": 0.037451784020463785
+    },
+    {
+      "word": "self",
+      "score": 0.03693589487797895
+    },
+    {
+      "word": "temporal",
+      "score": 0.03534810098004306
+    },
+    {
+      "word": "standard",
+      "score": 0.034176240249952326
+    },
+    {
+      "word": "frozen",
+      "score": 0.03401171464149483
+    },
+    {
+      "word": "using",
+      "score": 0.033872987039472446
+    },
+    {
+      "word": "efficient",
+      "score": 0.03364431165868257
+    },
+    {
+      "word": "object",
+      "score": 0.0335654383780655
+    },
+    {
+      "word": "free",
+      "score": 0.0334261974076353
+    },
+    {
+      "word": "vision",
+      "score": 0.03307845828434894
+    },
+    {
+      "word": "policy",
+      "score": 0.032935844685589785
+    },
+    {
+      "word": "text",
+      "score": 0.032236707621940607
+    },
+    {
+      "word": "space",
+      "score": 0.0319658187569535
+    },
+    {
+      "word": "forward",
+      "score": 0.0315896397359062
+    },
+    {
+      "word": "instance",
+      "score": 0.03078915475300422
+    },
+    {
+      "word": "structure",
+      "score": 0.029322915951202656
+    },
+    {
+      "word": "method",
+      "score": 0.028804025353017015
+    },
+    {
+      "word": "work",
+      "score": 0.028637931208065567
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "words": [
+        "model",
+        "memory",
+        "task",
+        "models",
+        "learning",
+        "training",
+        "diffusion",
+        "features",
+        "token",
+        "single",
+        "video",
+        "state"
+      ],
+      "score": 0.077856
+    },
+    {
+      "id": 2,
+      "words": [
+        "existing",
+        "view",
+        "data",
+        "fixed",
+        "language",
+        "alignment",
+        "step",
+        "networks",
+        "control",
+        "study",
+        "multi",
+        "tasks"
+      ],
+      "score": 0.053675
+    },
+    {
+      "id": 3,
+      "words": [
+        "image",
+        "generation",
+        "local",
+        "visual",
+        "methods",
+        "inference",
+        "path",
+        "introduce",
+        "framework",
+        "different",
+        "pass",
+        "tokens"
+      ],
+      "score": 0.044013
+    },
+    {
+      "id": 4,
+      "words": [
+        "design",
+        "trained",
+        "reward",
+        "representation",
+        "action",
+        "time",
+        "information",
+        "self",
+        "temporal",
+        "standard",
+        "frozen",
+        "using"
+      ],
+      "score": 0.037271
+    },
+    {
+      "id": 5,
+      "words": [
+        "efficient",
+        "object",
+        "free",
+        "vision",
+        "policy",
+        "text",
+        "space",
+        "forward",
+        "instance",
+        "structure",
+        "method",
+        "work"
+      ],
+      "score": 0.031666
+    }
+  ],
+  "llm_analysis": {
+    "hotspots": "Large-scale foundation models (LLMs, LVMs, multi-modal), diffusion-based generation (image/video), memory-augmented architectures & long-context modeling, embodied AI/robotics (control, state estimation), and alignment/safety mechanisms.",
+    "trends": "Shift from single-task/single-modality to unified multi-task/multi-modal generalist agents; emphasis on inference efficiency (single-step diffusion, fixed compute, token compression); integration of memory/state for continual/long-horizon reasoning; convergence of neuroscience/physics priors (quant-ph, q-bio.NC) with deep learning for robust representations.",
+    "future_directions": "Native multi-modal world models unifying video, language, and action; self-evolving/self-aligning systems with persistent memory; physics-informed and neuromorphic architectures for energy-efficient inference; generalist robotic policies via large-scale pre-training and sim-to-real transfer.",
+    "analysis_summary": "The landscape is dominated by scaling foundation models across vision, language, and action, driven by diffusion and transformer architectures. Core research pressure points are memory/context management, generation controllability, and deployment efficiency. Interdisciplinary signals (quantum, neuroscience, statistical physics) suggest a next wave of biologically/physically grounded architectures aiming for robust, efficient, and continual intelligence."
+  },
+  "wordcloud": {
+    "path": "/home/runner/work/arxiv_paper_tracker/arxiv_paper_tracker/src/data/analysis/wordcloud_2026-12-06.png"
+  },
+  "statistics": {
+    "total_papers": 30,
+    "total_authors": 154,
+    "categories_count": 15,
+    "category_distribution": {
+      "cs.LG": 21,
+      "cs.AI": 14,
+      "cs.CV": 13,
+      "cs.RO": 5,
+      "cs.CL": 4,
+      "cs.GR": 3,
+      "quant-ph": 2,
+      "math.DS": 2,
+      "cs.HC": 1,
+      "q-bio.NC": 1
+    },
+    "primary_distribution": {
+      "cs.CV": 10,
+      "cs.LG": 8,
+      "cs.RO": 4,
+      "cs.CL": 3,
+      "quant-ph": 2,
+      "cs.AI": 2,
+      "q-bio.NC": 1
+    },
+    "top_authors": {
+      "Ryo Sakai": 2,
+      "Seokju Cho": 1,
+      "Chan Hee Song": 1,
+      "Abhishek Badki": 1,
+      "Hang Su": 1,
+      "Bowen Wen": 1,
+      "Ryo Hachiuma": 1,
+      "Byung-Kwan Lee": 1,
+      "Siyi Chen": 1,
+      "Valts Blukis": 1
+    },
+    "top_keywords": [
+      "model",
+      "memory",
+      "task",
+      "models",
+      "learning",
+      "training",
+      "diffusion",
+      "features",
+      "token",
+      "single"
+    ]
+  },
+  "date": "2026-12-06"
+}

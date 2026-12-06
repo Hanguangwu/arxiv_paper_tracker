@@ -1,0 +1,712 @@
+{
+  "date": "2026-12-06",
+  "count": 30,
+  "papers": [
+    {
+      "id": "2612.06322v1",
+      "title": "Agentic Geometric Perception",
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su",
+        "Bowen Wen",
+        "Ryo Hachiuma",
+        "Byung-Kwan Lee",
+        "Siyi Chen",
+        "Valts Blukis",
+        "Chiao-An Yang",
+        "Sifei Liu",
+        "Stan Birchfield",
+        "Jan Kautz",
+        "Seungryong Kim",
+        "Yu-Chiang Frank Wang",
+        "Min-Hung Chen"
+      ],
+      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:59:57+00:00",
+      "updated": "2026-12-03T18:59:57+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06322v1",
+      "entry_url": "http://arxiv.org/abs/2612.06322v1",
+      "published_date": "2026-12-03",
+      "summary": "Agentic Geometric Perception introduces a coding agent that dynamically composes geometric perception tools at test time, outperforming state-of-the-art methods across 12 tasks without task-specific training."
+    },
+    {
+      "id": "2612.06319v1",
+      "title": "Learning to Learn Experiential Knowledge",
+      "authors": [
+        "Tong Chen",
+        "Teng Xiao",
+        "Mohan Cao",
+        "Chuanyang Jin",
+        "Faeze Brahman",
+        "Akari Asai",
+        "Hannaneh Hajishirzi",
+        "Luke Zettlemoyer"
+      ],
+      "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-03T18:59:55+00:00",
+      "updated": "2026-12-03T18:59:55+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06319v1",
+      "entry_url": "http://arxiv.org/abs/2612.06319v1",
+      "published_date": "2026-12-03",
+      "summary": "Analysis generation failed for this paper; please try again later."
+    },
+    {
+      "id": "2612.06318v1",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "authors": [
+        "Mian-Heng Shan",
+        "Cheng-De Fan",
+        "Cheng-Yu Yang",
+        "Cheng-Kuan Lin",
+        "Yu-Chee Tseng",
+        "Yu-Lun Liu"
+      ],
+      "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality without changing the original forecasting method. Experiments on recent DiT models show that LiteCa reduces feature-cache memory by 90-99% compared with module-level caching, while improving both inference speed and generation quality and achieving state-of-the-art performance. Project page: https://samynhn.github.io/LiteCa/",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:59:52+00:00",
+      "updated": "2026-12-03T18:59:52+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06318v1",
+      "entry_url": "http://arxiv.org/abs/2612.06318v1",
+      "published_date": "2026-12-03",
+      "summary": "LiteCa introduces a training-free, plug-and-play memory-efficient feature caching framework for Diffusion Transformers that exploits the low-rank structure of AdaLN modulation parameters to achieve 90-99% cache memory reduction while improving both inference speed and generation quality through an adjustable rank mechanism and Test-Time Correction."
+    },
+    {
+      "id": "2612.06312v1",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "authors": [
+        "Jerry Xiong",
+        "Ying Shen",
+        "Ismini Lourentzou"
+      ],
+      "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:59:23+00:00",
+      "updated": "2026-12-03T18:59:23+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06312v1",
+      "entry_url": "http://arxiv.org/abs/2612.06312v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper introduces WDDQ, a computationally efficient training recipe for expressive video diffusion world models that achieves state-of-the-art performance on Minecraft simulation while training from scratch in under 50 GPU hours, without relying on pretrained visual encoders, scene-specific overfitting, or privileged 3D geometric information."
+    },
+    {
+      "id": "2612.06311v1",
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "authors": [
+        "Ruchit Rawal",
+        "Menglin Jia",
+        "Kaiyu Yue",
+        "Tom Goldstein"
+      ],
+      "abstract": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder. To achieve strong single-pass performance, we introduce a new self-compression loss that trains the one-step prediction to match the model's current few-step generation from the same starting point, resulting in single-pass images that match the quality of a more expensive multi-step pipeline. Trained from scratch, our model achieves 0.82 on GenEval in a single forward pass without guidance. Operating on dense visual latents, the model also performs zero-shot edits on images by deleting, moving, rescaling a subject's tokens, remapping tokens to follow a painted layout, or shifting their latents along attribute directions--each in one forward pass without inversion. Interpolating captions or latents on the sphere produces coherent intermediate images. With brief fine-tuning, the same model handles one-step inpainting, outpainting, spatial control, and instruction-based editing in a single forward pass.",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:59:22+00:00",
+      "updated": "2026-12-03T18:59:22+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06311v1",
+      "entry_url": "http://arxiv.org/abs/2612.06311v1",
+      "published_date": "2026-12-03",
+      "summary": "Sphere encoders offer a native one-step alternative to diffusion for text-to-image generation, trained from scratch on frozen visual latents with a novel self-compression loss that aligns single-pass outputs with multi-step quality, achieving 0.82 on GenEval without guidance. The model enables diverse zero-shot edits—token deletion, movement, rescaling, layout remapping, and attribute shifting—in a single forward pass without inversion, while spherical interpolation of captions or latents yields coherent transitions. Brief fine-tuning further extends capabilities to inpainting, outpainting, spatial control, and instruction-based editing, all in one step."
+    },
+    {
+      "id": "2612.06308v1",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "authors": [
+        "Ziyao Shangguan",
+        "Ann Song",
+        "Tesca Fitzgerald"
+      ],
+      "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we introduce WAIT features, a set of hypothesis-driven introspective features organized around four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. We then learn temporal patterns over these features using episode-level outcome labels. Across three policy families and two LIBERO-based task settings, our models predict failures earlier and more accurately than existing methods and generalize to unseen tasks.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03T18:59:09+00:00",
+      "updated": "2026-12-03T18:59:09+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06308v1",
+      "entry_url": "http://arxiv.org/abs/2612.06308v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper introduces WAIT features, a set of introspective features derived from internal model signals such as attention weights, value vectors, and hidden states to predict failures in vision-language-action models. The features are organized into four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. By learning temporal patterns over these features with episode-level outcome labels, the method achieves earlier and more accurate failure prediction across three policy families and two LIBERO-based task settings, generalizing to unseen tasks."
+    },
+    {
+      "id": "2612.06309v1",
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "authors": [
+        "Ryo Sakai",
+        "Kohei Suzuki"
+      ],
+      "abstract": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in all our tests and thus does not forget its initial condition; \\textit{i.e.} it lacks the echo-state property that a reservoir requires. We introduce a tapered truncation, which damps the kept singular values that are close to the largest discarded one, and find that, with a suitable taper exponent, it restores the echo-state property for chains of up to 64 qubits. At a fixed number of features, the memory capacity of the TNRC grows with the width of the chain, its number of qubits, as that of a delay line grows with its length. At 64 qubits, it exceeds that of an echo state network with as many nodes as the TNRC has features. Meanwhile, the state remains nearly pure, and the entanglement across each bond, which cannot exceed $\\logχ$, stays far below this bound. Together, these results indicate that the memory is provided by the width of the chain and requires little entanglement. The bond dimension still matters: both the memory capacity and the information processing capacity grow with $χ$, although the latter remains below that of the echo state network.",
+      "categories": [
+        "quant-ph",
+        "cs.LG"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-03T18:59:09+00:00",
+      "updated": "2026-12-03T18:59:09+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06309v1",
+      "entry_url": "http://arxiv.org/abs/2612.06309v1",
+      "published_date": "2026-12-03",
+      "summary": "The authors propose a tensor-network reservoir computer (TNRC) by simulating a quantum Ising chain with matrix product density operators at low bond dimension. Standard singular value truncation leads to chaotic dynamics lacking the echo-state property, but a tapered truncation scheme restores it for chains up to 64 qubits. The TNRC's memory capacity grows with chain width, surpassing classical echo state networks at 64 qubits while maintaining low entanglement."
+    },
+    {
+      "id": "2612.06305v1",
+      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "authors": [
+        "Ryo Sakai",
+        "Yu Yamashiro"
+      ],
+      "abstract": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator. On Google's Quantum Virtual Machine, whose true noise is known, the model trained on many circuits of 10 qubits predicts held-out counts better than every single-circuit model in every comparison, and its mean total-variation distance to the true distributions is 7--16 times smaller than theirs. The Fisher information shows which circuit families identifiability requires. With families designed from this analysis, the data determine every direction of the model but one, apart from redundancies that change no prediction. A control model trained on circuits whose outputs factorize into one- and two-qubit patches leaves the coherent errors of the $CZ$ gates almost undetermined and predicts wide entangling circuits worse, whereas the full training set, with shallow circuits that entangle all qubits, determines these errors. At 16 qubits, the multi-circuit model again wins every comparison with the single-circuit models and recovers the coherent errors of the $CZ$ gates 4--9 times more accurately than they do, but it underestimates readout errors and idle relaxation.",
+      "categories": [
+        "quant-ph",
+        "cs.LG"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-03T18:59:02+00:00",
+      "updated": "2026-12-03T18:59:02+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06305v1",
+      "entry_url": "http://arxiv.org/abs/2612.06305v1",
+      "published_date": "2026-12-03",
+      "summary": "A differentiable, device-wide Markovian noise model is learned end-to-end from measurement counts of many structurally diverse quantum circuits simultaneously, using a matrix product density operator simulator; Fisher information analysis identifies the circuit families needed for full parameter identifiability, and on Google's Quantum Virtual Machine the multi-circuit model achieves 7–16× smaller total-variation distance to true distributions than single-circuit baselines at 10 qubits, while at 16 qubits it recovers CZ-gate coherent errors 4–9× more accurately, though it underestimates readout and idle relaxation errors."
+    },
+    {
+      "id": "2612.06304v1",
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "authors": [
+        "Florent Chiaroni",
+        "Ola Ahmad"
+      ],
+      "abstract": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders.   We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. By jointly optimizing instance discrimination and semantic knowledge distillation, MINDI learns complementary representations within a single backbone.   Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision. Crucially, the resulting frozen features support effective instance segmentation through a non-parametric procedure, without a learned downstream decoder or gradient-based adaptation. This direct usability underscores the value of learning instance-discriminative structure within the backbone itself. Code will be made publicly available.",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:59:00+00:00",
+      "updated": "2026-12-03T18:59:00+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06304v1",
+      "entry_url": "http://arxiv.org/abs/2612.06304v1",
+      "published_date": "2026-12-03",
+      "summary": "MINDI introduces a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities, enabling frozen features to support effective instance segmentation through a non-parametric procedure without learned decoders or gradient-based adaptation."
+    },
+    {
+      "id": "2612.06303v1",
+      "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+      "authors": [
+        "Jaume Ivars Grimalt"
+      ],
+      "abstract": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with step 1/R, which keeps the integration horizon and only refines the resolution. On ConvNeXt, Swin and ResNet, 128-fold refinement costs less than one ImageNet top-1 point, whereas changing the horizon drops accuracy to about 1% and interpolating the weights of consecutive blocks costs 8 to 23 points. A trained stage is therefore a sequence of one ODE per block, not a single ODE with weights that vary smoothly in depth. The refined path also shows how a stage transports its features. In ConvNeXt-T, the nine blocks of stage 3 write nearly orthogonal directions that no later block undoes, so the path turns sharply at every block boundary. When the nine blocks share one set of weights, the same stage becomes a single smooth flow: with 34% fewer parameters it loses 1.40 top-1 points (two runs per model under one recipe), and the frozen later layers of the same network already classify its state at 72.2% after three of the nine blocks, against 32.5% for the standard model. We focus on vision; the probe needs no retraining, and transformer language models, looped ones in particular, are the natural next test. Code: https://github.com/jaume2000/dynamics_skip_nn",
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03T18:58:53+00:00",
+      "updated": "2026-12-03T18:58:53+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06303v1",
+      "entry_url": "http://arxiv.org/abs/2612.06303v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper investigates whether trained residual networks function as ODE integrators by applying each block multiple times with smaller step sizes at inference without retraining, finding that 128-fold refinement preserves accuracy while changing the integration horizon or interpolating weights between blocks severely degrades performance, indicating each block implements a distinct ODE rather than a single smoothly varying ODE across a stage; feature dynamics analysis reveals standard ConvNeXt stages make sharp turns at block boundaries with nearly orthogonal updates, whereas weight-tied stages produce smooth flows with 34% fewer parameters and only 1.4% accuracy loss, enabling earlier classification by frozen downstream layers."
+    },
+    {
+      "id": "2612.06302v1",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "authors": [
+        "Maya Vishnevsky",
+        "Shelly Golan",
+        "Guy Ohayon",
+        "Daniel Cohen-Or",
+        "Or Patashnik"
+      ],
+      "abstract": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:58:47+00:00",
+      "updated": "2026-12-03T18:58:47+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06302v1",
+      "entry_url": "http://arxiv.org/abs/2612.06302v1",
+      "published_date": "2026-12-03",
+      "summary": "Analysis generation failed for this paper; please try again later."
+    },
+    {
+      "id": "2612.06298v1",
+      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "authors": [
+        "Jinbin Bai",
+        "Yuanzhi Zhu",
+        "Zheng Lu",
+        "Aosong Feng",
+        "Zijian Zhou",
+        "Jason Li",
+        "Ming-Hsuan Yang"
+      ],
+      "abstract": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement token-level distribution matching, we further introduce spatiotemporal adversarial regularization in the FSQ embedding space, providing a learned signal over multi-token spatial and temporal configurations. Distilled from URSA-1.7B, our student Mei generates a 49-frame $320\\times512$ video comprising 33,280 discrete tokens in a single network forward pass. It achieves a VBench Total of 82.25 compared with 81.75 for the 50-step teacher, while reducing the number of function evaluations (NFEs) from 100 to one when counting the teacher's conditional and unconditional guidance branches. With BF16 inference, Mei reaches a generation throughput of more than 50 video frames per second on a single H200 GPU. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models.",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03T18:57:07+00:00",
+      "updated": "2026-12-03T18:57:07+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06298v1",
+      "entry_url": "http://arxiv.org/abs/2612.06298v1",
+      "published_date": "2026-12-03",
+      "summary": "DDMD-V introduces the first one-step distillation framework for uniform discrete diffusion video generation, extending on-policy distribution matching to this setting by leveraging student-induced intermediate states along the teacher's corruption path and complementing token-level matching with spatiotemporal adversarial regularization in the FSQ embedding space. Distilled from the URSA-1.7B teacher, the student model Mei generates 49-frame 320×512 videos (33,280 discrete tokens) in a single forward pass, achieving a VBench Total score of 82.25—surpassing the 50-step teacher's 81.75—while reducing NFEs from 100 to 1 and enabling over 50 frames per second on a single H200 GPU with BF16 inference."
+    },
+    {
+      "id": "2612.06297v1",
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "authors": [
+        "Mingfei Chen",
+        "Amrita Mazumdar",
+        "Elie Aljalbout",
+        "Alperen Degirmenci",
+        "Shengze Wang",
+        "Claudia D'Arpino",
+        "Christian Jacobsen",
+        "Yashraj Narang",
+        "Eli Shlizerman",
+        "Shalini De Mello",
+        "Koki Nagano"
+      ],
+      "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.HC"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03T18:57:03+00:00",
+      "updated": "2026-12-03T18:57:03+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06297v1",
+      "entry_url": "http://arxiv.org/abs/2612.06297v1",
+      "published_date": "2026-12-03",
+      "summary": "RoboLINE introduces the first multimodal framework for interaction-aware navigation, enabling robots to pursue destinations while timely orienting toward active speakers in dynamic multi-person environments by learning from egocentric human videos, decoupling gaze from navigation, and adapting human motion to humanoid constraints via real-to-sim reinforcement learning."
+    },
+    {
+      "id": "2612.06293v1",
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "authors": [
+        "Saman Motamed",
+        "Minghao Chen",
+        "Luc Van Gool",
+        "Iro Laina"
+      ],
+      "abstract": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not, what else does it need to see? To address this question, we analyze object-centric reasoning in VLMs, tracing which visual tokens carry information about individual objects. For this analysis, we build two synthetic video benchmarks with training splits and exact per-object masks, one on physical plausibility, and one on causes, counterfactuals and counts. We train two state-of-the-art VLMs, Qwen3-VL-8B and InternVL3.5-8B, on the training splits of both benchmarks with a single recipe, varying only which visual tokens they see. We find that object tokens alone fall short of the full-token counterparts, but adding the halo of tokens around each object closes the gap. Our analysis shows that the vision encoder places object information in surrounding tokens, selected by position rather than image content, through their direct attention to the object. Building on these findings, we propose HaloTok, a token pruning method that uses a small trained head to predict object locations, keeps those tokens with their halo, and drops all other patches before the vision encoder. Across both synthetic benchmarks and real videos from Perception Test, HaloTok performs comparably to the full-token models for both VLMs, with no significant loss in any setting, using about half the tokens and up to twice the training speed.",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:56:49+00:00",
+      "updated": "2026-12-03T18:56:49+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06293v1",
+      "entry_url": "http://arxiv.org/abs/2612.06293v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper investigates object-centric reasoning in video language models (VLMs) by analyzing which visual tokens carry object information, discovering that object tokens alone are insufficient but adding surrounding \"halo\" tokens closes the performance gap, and proposing HaloTok, a token pruning method that retains object and halo tokens while dropping background patches, achieving comparable performance to full-token models with half the tokens and up to twice the training speed."
+    },
+    {
+      "id": "2612.06289v1",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+      "authors": [
+        "Aditya Dutt",
+        "Rong Xue",
+        "Benjamin J Kolligs",
+        "Junjie Ye",
+        "Yuliang Guo"
+      ],
+      "abstract": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during post-training reveals two properties. First, transfer flips sign across action-denoising noise levels: tasks that aid coarse motion at high noise can interfere with fine control at low noise. Second, transfer differs across vision, language, and action modules: tasks cooperating in one module can clash in another, while larger modules mask these local clashes in the whole-model gradient. Guided by these findings, we present SuGA (Surgical Gradient Alignment), an online post-training framework with zero inference overhead. On the forward pass, a constrained controller jointly schedules task probabilities and per-task noise distributions without degrading individual tasks. On the backward pass, module-wise gradient gating and task-routed LoRA damp conflicting trunk updates and isolate task-specific adaptations only where modules clash. Across $π_{0.5}$, ABC-DiT, and 5B XR-1, SuGA closes 51%-95% of the simulation specialist gap on conflicting skills and gains up to 12.8 points over joint fine-tuning under visual randomization with zero added parameters. On physical bimanual robots, SuGA raises success from 20.0% to 55.0% on $π_{0.5}$ and from 55.0% to 66.7% on XR-1, where it outperforms single-task specialists on every task.",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03T18:55:48+00:00",
+      "updated": "2026-12-03T18:55:48+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06289v1",
+      "entry_url": "http://arxiv.org/abs/2612.06289v1",
+      "published_date": "2026-12-03",
+      "summary": "SuGA addresses the challenge of multi-task robot learning by identifying that cross-task gradient interactions flip sign across noise levels and differ across model modules, then introduces an online post-training framework with a constrained controller for task/noise scheduling and module-wise gradient gating with task-routed LoRA to surgically align conflicting gradients, achieving significant gains on simulation and physical bimanual robots without inference overhead."
+    },
+    {
+      "id": "2612.06285v1",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "authors": [
+        "Amir Jalalirad",
+        "Tribhuvanesh Orekondy",
+        "Aleix Torres-Camps",
+        "Alex Batlle Casellas",
+        "Aleksandr Ermolov",
+        "Arnau Padres Masdemont",
+        "Motasem Alfarra",
+        "Dharmesh Tailor",
+        "Corrado Rainone",
+        "Davide Belli",
+        "Suparna S Nair",
+        "Christos Louizos",
+        "Jordi Ros-Giralt",
+        "Ork de Rooij",
+        "Arash Behboodi",
+        "Bence Major"
+      ],
+      "abstract": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system efficiency start from LVMs as starting point, rather than as a property of the system as a whole. We argue efficiency is instead an end-to-end property of the environment and the agent together, and should be designed for jointly from the outset. We instantiate this view with an API-first framework for agentic phone control, called FireAnt: target applications are mocked as lightweight FastAPI servers rather than full GUI stacks, giving a cheap, scalable substrate for data generation and training; the agent plans and acts exclusively over these structured APIs, never over pixels; and a Portable Action Layer reconciles the interface differences between this mocked training-time environment and the real, on-device target environment, so the same policy deploys to either without retraining. Our harness is also flexible and enables different common agentic functionalities (like context management or safety). Training with the mock environments and the Portable Action Layer, the resulting policy Pareto-dominates the GUI-grounded and frontier general-purpose baselines in success rate versus efficiency on both MobileWorld and MobileGym++, and we show it enables efficient control of real phone applications under the memory and latency constraints of on-device deployment.",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-03T18:54:57+00:00",
+      "updated": "2026-12-03T18:54:57+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06285v1",
+      "entry_url": "http://arxiv.org/abs/2612.06285v1",
+      "published_date": "2026-12-03",
+      "summary": "FireAnt introduces an API-first framework for efficient on-device agentic phone control that replaces GUI-first approaches by mocking applications as lightweight FastAPI servers for training, enabling agents to plan and act over structured APIs instead of pixels, and deploying via a Portable Action Layer that reconciles mocked and real environments without retraining, achieving Pareto-optimal success-rate-versus-efficiency trade-offs on MobileWorld and MobileGym++ while meeting on-device memory and latency constraints."
+    },
+    {
+      "id": "2612.06281v1",
+      "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+      "authors": [
+        "Dimitra Maoutsa"
+      ],
+      "abstract": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
+      "categories": [
+        "q-bio.NC",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.LG",
+        "math.DS"
+      ],
+      "primary_category": "q-bio.NC",
+      "published": "2026-12-03T18:53:58+00:00",
+      "updated": "2026-12-03T18:53:58+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06281v1",
+      "entry_url": "http://arxiv.org/abs/2612.06281v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper develops a dynamical systems theory for reward-modulated learning in linear recurrent networks, showing that recurrence shapes sparse-reward learning through temporal correlations in network trajectories, where the probability of reward becomes a Gaussian persistence problem characterized by the dominant eigenvalue of a transfer operator, and demonstrating that alignment between teacher and student temporal responses determines whether recurrence accelerates or delays escape from sparse-reward plateaus, with plateau-escape times growing exponentially with episode length in reward-limited regimes."
+    },
+    {
+      "id": "2612.06276v1",
+      "title": "Not Every Token Deserves Softmax",
+      "authors": [
+        "Aviv Bick",
+        "Arshia Afzal",
+        "Roger Waleffe",
+        "Aakash Lahoti",
+        "Mostofa Patwary",
+        "Mohammad Shoeybi",
+        "Bryan Catanzaro",
+        "Eric P. Xing",
+        "Albert Gu"
+      ],
+      "abstract": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M--2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25--53% less memory, respectively. Ark's smaller memory thus speeds up long-context decoding: at 64K, the 2B model is $1.8\\times$ faster than a GLA hybrid and $3.8\\times$ faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark.",
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03T18:52:12+00:00",
+      "updated": "2026-12-03T18:52:12+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06276v1",
+      "entry_url": "http://arxiv.org/abs/2612.06276v1",
+      "published_date": "2026-12-03",
+      "summary": "Attention Routing Kernels (Ark) introduce a token-level adaptive attention mechanism that dynamically routes each token to either a traditional KV cache (exponential kernel) or a fixed-size recurrent state (linear kernel) via a learned router, enabling per-token memory allocation. This architecture combines the recall benefits of softmax attention with the memory efficiency of linear attention, achieving competitive performance with Transformers and hybrid models while reducing memory by 90% and 25–53% respectively. Training uses a linear-time recurrent pass plus pairwise attention over retained keys, while inference maintains a fixed recurrent state plus a sparse KV cache. At 64K context length, the 2B-parameter Ark model decodes 1.8× faster than a GLA hybrid and 3.8× faster than FlashAttention-4."
+    },
+    {
+      "id": "2612.06259v1",
+      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "authors": [
+        "Kehlani Fay",
+        "Michael Tolley",
+        "Sha Yi",
+        "Xiaolong Wang"
+      ],
+      "abstract": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3D printed, and deployed on hardware. We demonstrate L2D on 15 tasks across five robot families, with two tasks on real hardware. Real and simulation results are available on our project website.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03T18:46:26+00:00",
+      "updated": "2026-12-03T18:46:26+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06259v1",
+      "entry_url": "http://arxiv.org/abs/2612.06259v1",
+      "published_date": "2026-12-03",
+      "summary": "Language to Co-Design (L2D) introduces a training-free framework that translates natural language prompts into optimized robot designs and controllers with manufacturable parts, bridging the gap between high-level task descriptions and physical robot realization. The system grounds language-driven design proposals in measured physics through simulation, operates across a unified co-design space spanning arms, grippers, hands, quadrupeds, and humanoids, and enables direct fabrication via 3D printing of simulation-optimized parts. Validated on 15 tasks across five robot families with two real-hardware deployments, L2D demonstrates that co-design can be made as accessible as describing desired robot behavior."
+    },
+    {
+      "id": "2612.06251v1",
+      "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+      "authors": [
+        "Ijay Narang",
+        "Jia Deng"
+      ],
+      "abstract": "Visual policies often process entire camera frames at every step, despite only small regions being relevant to control. In this paper, we study behavioral cloning subject to a hard pixel constraint. We introduce GlimpseBC, a simple learning algorithm in which a model jointly learns where to look and what to do from offline global view trajectories. Our model uses a differentiable crop to learn where to look from full-frame trajectories during training and a hard crop during inference, ensuring that it cannot access full-frame observations. On RoboMimic and Push-T, our models are competitive with full-frame policies (with comparable architecture) while reducing the computational cost in both training and inference. We additionally use the LIBERO-Spatial benchmark to study where narrow glimpses struggle. Code is available at https://github.com/ijay-narang/GlimpseBC.",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:43:32+00:00",
+      "updated": "2026-12-03T18:43:32+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06251v1",
+      "entry_url": "http://arxiv.org/abs/2612.06251v1",
+      "published_date": "2026-12-03",
+      "summary": "GlimpseBC introduces a behavioral cloning framework that learns saccadic visual policies under a hard pixel constraint, jointly optimizing where to look and what action to take using differentiable cropping during training and hard cropping at inference, achieving competitive performance on RoboMimic and Push-T while reducing computational cost, with LIBERO-Spatial analysis revealing limitations of narrow glimpses."
+    },
+    {
+      "id": "2612.06243v1",
+      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+      "authors": [
+        "Mohit Singh Chauhan",
+        "Dylan Bouchard"
+      ],
+      "abstract": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores are computed from watermarked token probabilities or from repeated generations that share the same watermark key, two settings that users of commercial APIs may face. Under SynthID and GumbelSoft, mean AUROC over models and datasets decreases by 0.05--0.09 for token-probability-based scorers and by 0.10--0.15 for self-consistency scorers. To recover the performance of self-consistency scorers, the conventional approach when token probabilities are unavailable, we propose \\emph{echoed-salt generation}, a black-box method that prompts the model to begin each sampled response with a distinct random string and discards the string before scoring. Across four watermarking schemes, five open-weight LLMs and four short-form datasets, echoed-salt generation restores the AUROC of self-consistency scorers to within 0.01 of standard sampling without a watermark and recovers most of the lost AUROC on two commercial LLMs.",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-03T18:39:41+00:00",
+      "updated": "2026-12-03T18:39:41+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06243v1",
+      "entry_url": "http://arxiv.org/abs/2612.06243v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper investigates how mandatory LLM watermarking degrades uncertainty quantification (UQ) for hallucination detection, showing that watermarking schemes like SynthID and GumbelSoft reduce AUROC by 0.05–0.15 for probability-based and self-consistency scorers, and proposes echoed-salt generation—a black-box technique prepending unique random strings to each sample—to restore self-consistency UQ performance to near-original levels across multiple models and watermarking methods."
+    },
+    {
+      "id": "2612.06239v1",
+      "title": "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development",
+      "authors": [
+        "Philipp Stark",
+        "Alexandros Sopasakis",
+        "Ola Hall",
+        "Markus Grillitsch"
+      ],
+      "abstract": "Regional opportunities for industrial development arise when local conditions favor particular economic activities. These conditions depend in part on a region's existing industry profile and on the economic relationships among its activities. Heterogeneous data sources on mobility, production, and firm ownership provide complementary evidence about this underlying industrial structure. We therefore develop a multi-view representation-learning framework for industries that integrates these different sources into a shared latent representation. By using graph diffusion, the framework captures both direct and indirect connections between industries. Applied to Swedish industries over three decades and three classification versions, the learned representation places industries from different classification periods within a common latent space. To evaluate this operationalization of opportunity, we construct an opportunity-density measure by combining latent similarity with local industry size. Higher opportunity density is consistently associated with industry entry and startup formation and with lower industry exit. Across classification periods, a one-standard-deviation increase in opportunity density is associated with 5.3-6.2 percentage-point higher industry-entry probabilities (117-136% of baseline rates), 8.9-13.7 percentage-point lower industry-exit probabilities (145-208%), and 1.1-1.7 percentage-point higher startup-formation probabilities (131-187%). Opportunity density remains associated with these outcomes in 41 of 42 models after accounting for information contained in the individual data sources. Our machine-learning framework shows how heterogeneous data can be integrated into a common latent structure and used to operationalize regional opportunity spaces, providing a new approach to studying industrial path development.",
+      "categories": [
+        "cs.LG",
+        "econ.GN"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03T18:37:26+00:00",
+      "updated": "2026-12-03T18:37:26+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06239v1",
+      "entry_url": "http://arxiv.org/abs/2612.06239v1",
+      "published_date": "2026-12-03",
+      "summary": "Analysis generation failed for this paper; please try again later."
+    },
+    {
+      "id": "2612.06233v1",
+      "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+      "authors": [
+        "Can Gümeli",
+        "Weihang Li",
+        "Luca Collorone",
+        "Benjamin Busam"
+      ],
+      "abstract": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape information while accommodating imperfect matches, we combine CAD-free and CAD-conditioned pose hypotheses at little additional cost. On ScanNet, CADRoom3D improves the state of the art from 21.0% to 35.4% in retrieval-aware alignment accuracy and from 50.5% to 69.6% in camera-frustum plane AP. Our CAD alignment generalizes zero-shot, and our pose regression heads outperform state-of-the-art CAD-free and CAD-conditioned pose estimators. CADRoom3D is fast, running in 63 ms (excluding segmentation) for an image containing 8 objects.",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:34:32+00:00",
+      "updated": "2026-12-03T18:34:32+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06233v1",
+      "entry_url": "http://arxiv.org/abs/2612.06233v1",
+      "published_date": "2026-12-03",
+      "summary": "CADRoom3D introduces a feed-forward system that reconstructs structured 3D room layouts with aligned CAD models from a single image, using shared geometric features and a transformer backbone to jointly predict object poses, CAD retrieval embeddings, and room planes. It achieves significant improvements on ScanNet, boosting retrieval-aware alignment accuracy from 21.0% to 35.4% and camera-frustum plane AP from 50.5% to 69.6%, while running in 63 ms per image."
+    },
+    {
+      "id": "2612.06227v1",
+      "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+      "authors": [
+        "Disha Maheshwari",
+        "Yong Liu",
+        "Yingyan Celine Lin"
+      ],
+      "abstract": "Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified. In this paper, we introduce HEADSTART, a verifier-guided framework that overlaps these two operations. Specifically, a lightweight probe exploits intermediate verifier representations to rank likely verification outcomes, jointly predicting the first rejection position and its correction token. The frozen drafter then prepares outcome-conditioned continuations in a single packed pass, and the continuation that matches the final verifier verdict is reused. Since every reused proposal still undergoes standard target verification, HEADSTART preserves the output of sequential decoding under the evaluated greedy decoding settings. Experiments on seven benchmark suites with same-device execution on a single H200 show that HEADSTART improves AR-normalized speedup over sequential drafting by up to 54 and 44 percentage points with DFlash and DSpark, respectively.",
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03T18:31:56+00:00",
+      "updated": "2026-12-03T18:31:56+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06227v1",
+      "entry_url": "http://arxiv.org/abs/2612.06227v1",
+      "published_date": "2026-12-03",
+      "summary": "HEADSTART introduces a verifier-guided parallel drafting framework that overlaps drafting and verification in speculative decoding by using a lightweight probe on intermediate verifier representations to predict the first rejection position and its correction token, enabling a frozen drafter to prepare outcome-conditioned continuations in a single packed pass, with the matching continuation reused after standard target verification, preserving sequential decoding output while achieving up to 54 and 44 percentage points AR-normalized speedup over sequential drafting with DFlash and DSpark respectively on seven benchmarks using a single H200."
+    },
+    {
+      "id": "2612.06225v1",
+      "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+      "authors": [
+        "Mehrnaz Asadi",
+        "Parsa Razmara",
+        "Saba A. Farahani",
+        "S. Alireza Seyyed Mousavi",
+        "Hung Cao",
+        "Amir M. Rahmani",
+        "Terence D. Sanger"
+      ],
+      "abstract": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing. GLANCE combines recurrent temporal encoding and spatial attention with complementary global and local matching pathways. The global pathway aligns a neural sentence representation with candidate sentence embeddings, while the local pathway compares time-resolved neural features with contextual candidate-word embeddings, without requiring word-onset supervision or a fixed word-to-time alignment. Training combines a multi-positive contrastive objective that accounts for repeated transcripts, lightweight adaptation of frozen text features, and paired full and partially masked neural views. We evaluate GLANCE on 13 recordings from four Brain Treebank participants using temporally blocked splits. Under 100-way within-movie retrieval, GLANCE achieves subject-averaged Recall@10 of 15.13% with standard candidates and 14.20% with duration-matched candidates. Mean Recall@10 exceeds the 10% random-ranking reference in all 13 recordings under both protocols. These findings support global-local embedding alignment for retrieving heard sentences from intracranial activity during naturalistic movie viewing.",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-03T18:30:10+00:00",
+      "updated": "2026-12-03T18:30:10+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06225v1",
+      "entry_url": "http://arxiv.org/abs/2612.06225v1",
+      "published_date": "2026-12-03",
+      "summary": "Analysis generation failed for this paper; please try again later."
+    },
+    {
+      "id": "2612.06223v1",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "authors": [
+        "Andy Zeyi Liu",
+        "Haoran Sun",
+        "Yagiz Devre",
+        "Lukas Kuhn",
+        "Michael Li",
+        "Lucas Maes",
+        "Lucas Baker",
+        "Randall Balestriero",
+        "John Sous"
+      ],
+      "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "stat.ML"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03T18:29:31+00:00",
+      "updated": "2026-12-03T18:29:31+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06223v1",
+      "entry_url": "http://arxiv.org/abs/2612.06223v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper presents the first systematic study of scaling laws for Joint-Embedding Predictive Architecture (JEPA) pretraining, specifically examining the video-based LeVJEPA model across encoder sizes from 5.5M to 1.01B parameters trained on approximately 170,000 hours of video data. The authors establish two empirical scaling laws: one for training to convergence (multiple data passes) reflecting current practice, and another for a single nominal pass of mostly fresh data. They demonstrate that test loss strongly correlates with downstream performance across image recognition, video understanding, and robotic manipulation, and find that LeVJEPA is highly data-efficient with compute-optimal allocation favoring model size over data, particularly on fresh data where optimal data size scales nearly as the square root of model size."
+    },
+    {
+      "id": "2612.06215v1",
+      "title": "On the use and limitations of large language models in historical scholarship",
+      "authors": [
+        "Holle Meding",
+        "Aurel Daugs"
+      ],
+      "abstract": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-03T18:24:04+00:00",
+      "updated": "2026-12-03T18:24:04+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06215v1",
+      "entry_url": "http://arxiv.org/abs/2612.06215v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper examines the integration of large language models (LLMs) into historical scholarship, identifying five key methodological and epistemological challenges: hallucinations, chrono-insensitivity, informational presentism and Anglocentrism, human alignment and content moderation, and opacity. Through a case study on GDR memory discourse, the authors demonstrate the potential of LLMs for Named Entity Recognition (NER) while advocating for critical, use-specific engagement with these models. The analysis highlights how these limitations affect historical research practices and suggests that LLMs can be valuable tools when applied with appropriate critical awareness."
+    },
+    {
+      "id": "2612.06207v1",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "authors": [
+        "Jian Zhang",
+        "Bangya Liu",
+        "Nuo Chen",
+        "Hao Wang",
+        "Sisong Bei",
+        "Xinyu Gong",
+        "Gordon Wetzstein",
+        "Yipeng Wang",
+        "Zhiwen Fan"
+      ],
+      "abstract": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further substantiating our principle.",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T18:18:46+00:00",
+      "updated": "2026-12-03T18:18:46+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06207v1",
+      "entry_url": "http://arxiv.org/abs/2612.06207v1",
+      "published_date": "2026-12-03",
+      "summary": "Diffusion-Based View Synthesis Revisited presents ViewNeXt, a novel approach that adapts pretrained video diffusion models for novel view synthesis by preserving the backbone's native content transfer capabilities while adding precise camera control through a targeted conditioning architecture, achieving state-of-the-art perceptual quality and camera accuracy across both sparse-view and continuous-trajectory tasks with only 650 GPU hours of training."
+    },
+    {
+      "id": "2612.06206v1",
+      "title": "What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement",
+      "authors": [
+        "Rafał Wrona"
+      ],
+      "abstract": "In Gemma-3-270M we replaced one MLP input of a recipient prompt with that of its donor and measured the change in a pronoun logit margin. A public sparse transcoder predicted that change with relative RMS error 0.101. For small edits toward the same donor, its fixed-mask derivative had a readout correlation of 0.449 with the native derivative. We varied the edit size in 29 signal-qualified model-layer-readout cells from five FP32 checkpoints, keeping layer, prompts and downstream computation fixed. At 5% of the donor displacement the native first-order (Taylor) prediction had lower error in every cell. At the donor endpoint the transcoder beat Taylor in 25, but Taylor is a weak comparator there (median error 0.942, close to that of predicting no change). Four evaluations of the native Jacobian along the edit path (IG4) had lower error than the transcoder in all 23 cells where we measured them, and a ridge map fitted on FIT records did in 13 of 29. We also compared the transcoder with native MLP neurons, keeping as many per endpoint as it has active gated features on average. The result depends on how the neurons are centered. With a general-text center the transcoder won in all four cells selected as endpoint successes, two by small margins. With a center from unlabelled task prompts, native neurons won in two of five cells and three differences were unresolved.",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03T18:18:45+00:00",
+      "updated": "2026-12-03T18:18:45+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06206v1",
+      "entry_url": "http://arxiv.org/abs/2612.06206v1",
+      "published_date": "2026-12-03",
+      "summary": "Analysis generation failed for this paper; please try again later."
+    },
+    {
+      "id": "2612.06200v1",
+      "title": "Rescaling shapes the geometry and dynamics of learning in ReLU networks",
+      "authors": [
+        "Pierrick Leroy",
+        "Marco Nurisso",
+        "Francesco Vaccarino"
+      ],
+      "abstract": "The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an invariant set $\\mathcal{H}(c)$, a quadratic algebraic affine set fixed at initialization and indexed by the balance vector $c$. Prior work has revealed how gradient flow dynamics can be influenced by the geometry and topology of the invariant set where training starts. In this paper, we characterize, for a general class of networks (DAGs), the relationships and trade-offs between different invariant sets, and thus different initializations, from three complementary points of view: functional, topological, and dynamical. Among all invariant sets, the balanced $\\mathcal{H}(0)$ is singled out as the most identifiable one and as the categorical quotient of the parameter space by the rescaling action.",
+      "categories": [
+        "cs.LG",
+        "math.AG",
+        "math.DS"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-03T18:17:20+00:00",
+      "updated": "2026-12-03T18:17:20+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06200v1",
+      "entry_url": "http://arxiv.org/abs/2612.06200v1",
+      "published_date": "2026-12-03",
+      "summary": "This paper investigates how rescaling symmetry in ReLU networks partitions parameter space into invariant sets that constrain gradient flow dynamics, characterizing the functional, topological, and dynamical relationships between these sets for general directed acyclic graph architectures and identifying the balanced invariant set as the categorical quotient of the parameter space."
+    }
+  ]
+}
